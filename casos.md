@@ -403,7 +403,9 @@ Qué planteé: `maxLength` cuenta items del audit sin comparar selector.
 
 Qué pasó:
 
-**29-oct-2026**: connorjclark respondió que es el comportamiento esperado y documentado: `maxLength` es una aserción numérica sin estado sobre `details.items.length`, y `lhci assert` evalúa solo las corridas actuales, sin baseline ni snapshot de items o selectores previos. El texto dice "Closing as not planned", pero GitHub registra el cierre como completed. Sin respuesta mía.
+**29-oct-2026**: connorjclark respondió que es el comportamiento esperado y documentado: `maxLength` es una aserción numérica sin estado sobre `details.items.length`, y `lhci assert` evalúa solo las corridas actuales, sin baseline ni snapshot de items o selectores previos. El texto dice "Closing as not planned", pero GitHub registra el cierre como completed.
+
+**27-nov-2026**: respondí aceptando el cierre y dejé registrado que, como maxLength solo cuenta items, un arreglo y una regresión del mismo tamaño se cancelan y la aserción sigue verde; si alguna vez se quiere identidad por item, la clave natural es el selector o la URL comparados contra el LHR de la corrida anterior.
 
 Sin pendientes.
 
@@ -831,7 +833,7 @@ Caso 18 — diff_cover #619 — **Closed (completed)** — cerrado sin comentari
 
 Caso 19 — pa11y-ci #352 — Open — sin historia
 
-Caso 20 — lighthouse-ci #1145 — **Closed** — connorjclark (29-oct): funciona según lo documentado, assert sin estado; "not planned" en el texto, completed en GitHub
+Caso 20 — lighthouse-ci #1145 — **Closed** — connorjclark (29-oct): funciona según lo documentado, assert sin estado; "not planned" en el texto, completed en GitHub; respondí aceptando el cierre el 27-nov
 
 Caso 21 — eslint-seatbelt #30 — Open — sin historia
 
