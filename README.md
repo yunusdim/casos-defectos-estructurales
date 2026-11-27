@@ -49,11 +49,11 @@ como recuento vigente al censo del 9 de septiembre, que queda abajo como
 historia.
 
 44 casos indexados, 34 en la primera linea y 10 en la segunda. 42 son
-issues: 14 cerrados y 28 abiertos. Los otros dos son un comentario en una
+issues: 18 cerrados y 24 abiertos. Los otros dos son un comentario en una
 discussion (oxc #22198) y un reporte de disclosure coordinada (MSRC), que no
-tienen estado de issue. 31 casos con respuesta registrada del proyecto
-(comentario, accion o cierre); 13 sin respuesta. Actualizado el 3 de noviembre
-(movimientos abajo).
+tienen estado de issue. 33 casos con respuesta registrada del proyecto
+(comentario, accion o cierre); 11 sin respuesta. Cifras actualizadas al 27 de
+noviembre (movimientos abajo).
 
 El proyecto escribio y publico el cambio:
 
@@ -66,6 +66,7 @@ El proyecto escribio y publico el cambio:
   13-oct: sanitize_control_tokens, cobertura de todos los control tokens y
   un guard que rechaza si el contenido produce el id de un control token.
   Issue cerrado el 20-oct.
+- BerriAI/litellm #36917. Fix en v1.98.0 (#34290), cerrado el 5-nov.
 
 El proyecto mergeo mi parche:
 
@@ -76,24 +77,28 @@ Un tercero escribio o esta escribiendo el fix:
 
 - PyCQA/bandit #1467. Un tercero reprodujo el caso y escribio el fix. El
   repo no acepta PRs externas.
-- realm/SwiftLint #6871. PR #6872 de LizunovSergey, abierta. El 6-oct
-  Akhrameev marco un falso positivo en la heuristica de anclas.
+- realm/SwiftLint #6871. LizunovSergey cerro su PR #6872 el 2-nov: el fix
+  necesita identidad en la entrada de baseline, decision de formato de los
+  mantenedores.
+- rubocop/rubocop #15570. PR #15705 de aprylewu, mergeada por bbatsov el
+  11-nov: los globs de exclusion se expanden antes del audit.
 - gitleaks/gitleaks #2239. breken-ai trabaja el fix desde el 28-sep y espera
   que los mantenedores definan la migracion de las entradas por posicion.
 
 Aceptado o en decision, todavia sin construir:
 
-- eslint/eslint #21223. Gap confirmado por el equipo el 26-oct, en agenda
-  del TSC como cambio semver-minor.
 - eslint/eslint #21226. El equipo pidio un RFC; descripcion reescrita con la
-  propuesta concreta el 28-oct.
+  propuesta concreta el 28-oct, objeciones respondidas el 27-nov.
 - webpro-nl/knip #1949. Aceptado y derivado a #1532, que sigue abierto.
 - stylelint/stylelint #9438. Retitulado y aceptado como pedido de funcion.
 - github/spec-kit #4106. Preset en el catalogo de la comunidad (PR #4201);
-  el PR de un tercero, #4160, sigue abierto.
+  el PR de un tercero, #4160, sigue abierto. Los dos, marcados stale el
+  17-nov.
 
-Los cierres sin cambio tambien estan en el indice, con el motivo. El ultimo
-es apache/maven-pmd-plugin #724, cerrado como not planned el 11-oct.
+Los cierres sin cambio tambien estan en el indice, con el motivo. Los mas
+recientes: eslint/eslint #21223, rechazado por el TSC el 29-oct;
+GoogleChrome/lighthouse-ci #1145, cerrado el 29-oct como comportamiento
+documentado; apache/maven-pmd-plugin #724, not planned el 11-oct.
 Bachmann1234/diff_cover #619 figura cerrado como completed, pero sin
 comentario, PR ni commit: queda como incierto.
 
@@ -250,3 +255,25 @@ Verificado en vivo contra cada hilo. Con esto se reconto el censo completo
   -failOnDuplication=N% del CLI (PR #28). Rechazo persistir fingerprints entre
   corridas por diseno y senalo que el XML ya emite un fingerprint por set.
   Respondi el 3-nov. Pasa de sin respuesta a con respuesta.
+
+## Movimientos al 27 de noviembre de 2026
+
+- eslint/eslint #21223. El TSC rechazo la propuesta el 29-oct y nzakas cerro
+  el issue como not planned.
+- eslint/eslint #21226. fasttime saco needs info y Stale, resumio la
+  propuesta y marco dos costos: mantenimiento y reglas que repiten el mismo
+  texto (no-console). Pidio opinion al equipo. Respondi el 27-nov: el digest
+  es sobre el multiconjunto de textos, no se mueve ante texto identico ni ante
+  corrimientos. Un tercero lo referencio desde bigbizze/lintai#13.
+- rubocop/rubocop #15570. PR #15705 de un tercero mergeada el 11-nov
+  (3c84b02). El fix entro al codigo.
+- GoogleChrome/lighthouse-ci #1145. Cerrado el 29-oct: maxLength es una
+  asercion sin estado y lhci assert no guarda baseline entre corridas.
+- BerriAI/litellm #36917. Fix en v1.98.0 (#34290), cerrado el 5-nov; el caso
+  de Copilot sigue en #48568.
+- mem0ai/mem0 #5439. Un tercero reprodujo el 17-nov el cruce de scopes dentro
+  de un mismo usuario, con perdida de links en AsyncMemory.delete_all. La PR
+  #6882 lo evitaria y sigue abierta.
+- github/spec-kit #4106 y PR #4160. Marcados stale el 17-nov.
+- anthropics/claude-code #81562 y can1357/oh-my-pi #10294. Cerrados por
+  inactividad el 18-nov y el 25-nov.
