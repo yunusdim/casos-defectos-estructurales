@@ -1,6 +1,6 @@
 # Casos — defectos estructurales reportados
 
-Corte: 2026-09-09. Abre la segunda línea de casos, sobre gobierno determinista de contexto, a partir de RICK Runtime v9. La auditoría en vivo de los 33 casos de la primera línea es del 18-ago. La actualización previa fue del 17-ago (incorpora el movimiento del 16-ago en 6 casos — 4 cierres nuevos y 2 respuestas sustantivas de mantenedor — sobre la base del segundo rastrillaje de 6 categorías nuevas y el filing de 11 issues más: 9 en vivo + 2 code-only). Ledger de todos los casos donde participé: qué se planteó, qué aporté, qué pasó, si hay historia o no. Verificado contra el estado real de cada issue/discussion/reporte, no contra memoria de sesión. Movimientos verificados al 16-sep-2026 registrados en cada caso afectado y en la sección de circulación de Engine Provenance al final. El 14-oct-2026 se agregó el caso 44 (primera línea, ruff #1149): el índice pasa a 44, el censo agregado sigue siendo el del 9-sep (33 en primera línea, 10 en segunda, 43 indexados a esa fecha). El 17-oct-2026 se actualizó la circulación de goose #11041: el punto que dejé quedó en el código (PR #12914) y candado con test. El 28-oct-2026 se actualizaron contra el estado en vivo los casos 2, 7, 10, 11, 14, 18, 23, 32 y 34 (cierres de dependency-cruiser #1078, maven-pmd-plugin #724 y transformers #29279; eslint #21223 en agenda del TSC; diff_cover #619 pasa a incierto); con eso se recontó el censo en vivo: 44 indexados (34 en primera línea, 10 en segunda), 42 issues con 14 cerrados y 28 abiertos, más 1 comentario en discussion y 1 reporte MSRC, y 30 casos con respuesta registrada del proyecto (comentario, acción o cierre). El 3-nov-2026 se actualizaron los casos 11 (SwiftLint #6871: PR #6872 cerrada por su autor) y 28 (simian #23: reproducido, fix del CLI en PR #28); el censo pasa a 31 casos con respuesta y 13 sin respuesta. El Resumen de abajo queda como censo del 9-sep.
+Corte: 2026-09-09. Abre la segunda línea de casos, sobre gobierno determinista de contexto, a partir de RICK Runtime v9. La auditoría en vivo de los 33 casos de la primera línea es del 18-ago. La actualización previa fue del 17-ago (incorpora el movimiento del 16-ago en 6 casos — 4 cierres nuevos y 2 respuestas sustantivas de mantenedor — sobre la base del segundo rastrillaje de 6 categorías nuevas y el filing de 11 issues más: 9 en vivo + 2 code-only). Ledger de todos los casos donde participé: qué se planteó, qué aporté, qué pasó, si hay historia o no. Verificado contra el estado real de cada issue/discussion/reporte, no contra memoria de sesión. Movimientos verificados al 16-sep-2026 registrados en cada caso afectado y en la sección de circulación de Engine Provenance al final. El 14-oct-2026 se agregó el caso 44 (primera línea, ruff #1149): el índice pasa a 44, el censo agregado sigue siendo el del 9-sep (33 en primera línea, 10 en segunda, 43 indexados a esa fecha). El 17-oct-2026 se actualizó la circulación de goose #11041: el punto que dejé quedó en el código (PR #12914) y candado con test. El 28-oct-2026 se actualizaron contra el estado en vivo los casos 2, 7, 10, 11, 14, 18, 23, 32 y 34 (cierres de dependency-cruiser #1078, maven-pmd-plugin #724 y transformers #29279; eslint #21223 en agenda del TSC; diff_cover #619 pasa a incierto); con eso se recontó el censo en vivo: 44 indexados (34 en primera línea, 10 en segunda), 42 issues con 14 cerrados y 28 abiertos, más 1 comentario en discussion y 1 reporte MSRC, y 30 casos con respuesta registrada del proyecto (comentario, acción o cierre). El 3-nov-2026 se actualizaron los casos 11 (SwiftLint #6871: PR #6872 cerrada por su autor) y 28 (simian #23: reproducido, fix del CLI en PR #28); el censo pasa a 31 casos con respuesta y 13 sin respuesta. El 27-nov-2026 se actualizaron contra el estado en vivo los casos 6, 7, 9, 10, 20, 38 y 43 y la circulación (claude-code #81562 y oh-my-pi #10294, cerrados por inactividad); el censo pasa a 18 cerrados y 24 abiertos entre los 42 issues, y a 33 casos con respuesta y 11 sin respuesta. El Resumen de abajo queda como censo del 9-sep.
 
 Resumen: 31 issues de GitHub + 1 comentario en discussion + 1 reporte MSRC = 33 casos en la primera línea (+ 1 intento bloqueado, mypy-baseline, no cuenta como caso), más 10 en la segunda: 43 en total. 11 cerrados: 4 con resultado a favor (import-linter #375 completed con la PR #376 mergeada y crédito en docs/authors.md; jscpd #938 implementado y publicado en la release v5.1.0; knip #1949 aceptado y derivado a #1532, que al 9-sep sigue abierto; gemini-cli #28859 completed con la PR #29252 del mantenedor mergeada el 8-sep), 3 con comentario del mantenedor (phpstan #15078 completed tras respuesta sustantiva, golangci-lint #6714 declined, deptry #1654 not-planned con "AI slop") y 4 sin ningún comentario (dependency-check #8751, pip-audit #1113 y diff_cover #619, todos not-planned/completed mudos, más Hypothesis #4854 cerrado por política de AI). Entre los abiertos con intercambio real: SwiftLint #6871 tiene PR de fix abierta por un tercero; dependency-cruiser #1078 con las dos propuestas aceptadas como trabajo futuro; eslint #21223 etiquetado `core` y `feature`, con la implementación en discusión en el equipo; eslint #21226 respondido con repro verificado tras el pedido de caso de uso; stylelint #9438 retitulado por el mantenedor (jeddy3) y aceptado como pedido de función; gitleaks #2239 y bandit #1467 reproducidos de forma independiente por terceros. MSRC: cerrado el 24-ago-2026 como Low severity, sin CVE, fix planificado — detalle completo en el caso 15. El resto, sin respuesta todavía.
 
@@ -107,7 +107,7 @@ Qué pasó — con historia real:
 ## 6 · github/spec-kit #4106 — el caso con más interacción
 
 **Link**: https://github.com/github/spec-kit/issues/4106
-**Estado**: Open. **Preset mergeado al catálogo de la comunidad (16-sep). PR de un tercero (#4160) llevándolo al core, con cambios pedidos por el mantenedor.**
+**Estado**: Open, label `stale` desde el 17-nov. **Preset mergeado al catálogo de la comunidad (16-sep). PR de un tercero (#4160) llevándolo al core, diferida por el mantenedor y también marcada stale.**
 
 Qué planteé: `/speckit.analyze` no detecta cuando un vocabulario cerrado (un set de valores admisibles) se enumera distinto en distintas partes de una spec — ni la verificación estructural ni el oráculo de trayectorias lo cubren. Con un caso medido propio: un sistema de 40 módulos generado por contrato, 4 defectos sobrevivieron verificación completa, los 4 eran la misma clase de error (transcripción de una definición), uno de ellos exactamente este.
 
@@ -148,12 +148,16 @@ Qué pasó — historia sustancial:
 
 — **16-sep-2026**: el preset quedó **mergeado en el catálogo de la comunidad** (PR #4201, cerrado por mnriem con *"Thank you!"*), y el issue de submission #4192 quedó cerrado como completado. Volví a este issue con el link del preset publicado, y dejé en la PR de core #4160 las dos advertencias de haber construido el instrumento: reportar coverage en cada corrida (declarations inspected vs recognised, para que un cero no se lea como limpio) y fijar la unidad de `declarations inspected`, hoy indefinida, para que dos agentes sobre la misma spec no reporten coberturas distintas. #4160 sigue abierta con cambios pedidos por mnriem.
 
+**17-nov-2026**: el bot marcó stale el issue #4106 y la PR #4160; ambos se cierran solos a los 30 días sin una actualización sustantiva. La última intervención del mantenedor (mnriem, 17-sep) difiere el cambio de core hasta reunir evidencia de agentes antes y después; el preset sigue en el catálogo.
+
+Pendiente: que #4160 avance o se cierre por stale.
+
 ---
 
 ## 7 · eslint/eslint #21223
 
 **Link**: https://github.com/eslint/eslint/issues/21223
-**Estado**: Open, labels `core`, `feature`, `evaluating`, `tsc agenda`. **Gap confirmado por el equipo el 26-oct y enviado a decisión del TSC (semver-minor).**
+**Estado**: **Closed (not planned)** el 29-oct por nzakas: el TSC rechazó la propuesta. El gap había sido confirmado por el equipo el 26-oct.
 
 Qué planteé: distinguí este pedido de dos issues previos relacionados y cerrados (#19321 cerrado como duplicado de #17609; #17609 resuelto por detección de fixes circulares en v9.23.0) — argumenté que la detección circular no cubre el caso real: salida silenciosa por `MAX_AUTOFIX_PASSES` agotado con fixes pendientes. Mismo argumento de fondo que en openrewrite: presupuesto agotado no es un resultado, es un control.
 
@@ -173,7 +177,9 @@ Qué pasó — verificado en vivo el 16-ago-2026:
 
 **26-oct-2026**: SwetaTanwar confirmó que el gap es real y que no lo cubren #17609 ni el warning de circular fixes de v9.23.0. Por ser cambio de comportamiento del core (semver-minor) lo puso en agenda del TSC con un resumen. Labels nuevos: `evaluating` y `tsc agenda`.
 
-Pendiente: decisión del TSC.
+**29-oct-2026**: el TSC rechazó la propuesta en su reunión del 29-oct y dejó el comportamiento sin cambios. nzakas cerró el issue como not planned con la resolución.
+
+Sin pendientes.
 
 ---
 
@@ -198,18 +204,24 @@ Qué pasó — con historia real, verificado en vivo el 2026-08-15:
 ## 9 · rubocop/rubocop #15570
 
 **Link**: https://github.com/rubocop/rubocop/issues/15570
-**Estado**: Open. Sin historia — 0 comentarios.
+**Estado**: **Closed (completed)** el 11-nov por bbatsov. **PR #15705 de un tercero (aprylewu) mergeada: el fix entró al código.**
 
 Qué planteé: `TodoAudit#offending_cops_without_todo` filtra por `File.file?`, que es `false` para un string con glob — así que cualquier entrada `Exclude` con wildcard (`**/*_spec.rb`, típico en cops de RSpec generadas automáticamente) nunca entra al set auditado, nunca se marca como stale. Verificado con búsqueda de código: ~6.300 repos con este patrón, incluyendo proyectos grandes (mongodb/mongoid, gocardless/statesman). Pedí expandir los globs antes del filtro.
 
-Qué pasó: nada aún.
+Qué pasó:
+
+**12-sep-2026**: aprylewu abrió la PR #15705 ("[Fix #15570] Fix false unused todo reports for glob exclusions"). Expande cada entrada de exclusión a los archivos fuente que matchean y la conserva si alguno sigue reportando el cop, en vez de tratar el glob como nombre literal.
+
+**11-nov-2026**: bbatsov mergeó la PR #15705 (commit 3c84b02) y el issue cerró como completed. Es lo que pedí: expandir los globs antes del filtro.
+
+Sin pendientes.
 
 ---
 
 ## 10 · eslint/eslint #21226 — el caso original de la línea de trabajo
 
 **Link**: https://github.com/eslint/eslint/issues/21226
-**Estado**: Open. Labels `core`, `enhancement`, `needs info`, `Stale`. **fasttime pidió volcar la propuesta concreta en la descripción para una discusión de RFC; descripción reescrita el 28-oct.**
+**Estado**: Open, labels `core` y `enhancement`, en Feedback Needed. **fasttime pidió opinión del equipo sobre la propuesta (28-oct); respondí sus dos objeciones el 27-nov.**
 
 Qué planteé: `eslint-suppressions.json` bucketiza por `(file, rule) → count`, no por identidad de violación. Reproducido: 2 violaciones reales suprimidas (count: 2), arreglé una, introduje otra distinta en el mismo archivo, el count se mantiene en 2 — ni el lint normal ni `--prune-suppressions` (la herramienta de auditoría dedicada) lo detectan. Pedí que `--prune-suppressions` marque, al menos como warning, buckets donde el count coincide pero el set de ocurrencias cambió.
 
@@ -235,7 +247,13 @@ Qué pasó: este es el issue origen — todos los demás casos de "count sin ide
 
 **28-oct-2026**: reescribí la descripción con la propuesta concreta (digest sobre el texto normalizado del rango, count sin cambios como gate, reporta sin invalidar, compatible hacia atrás), con prior art, #16755, DOI y ledger. Comenté que está lista para el RFC o la PR.
 
-Pendiente: respuesta del equipo y que salga el label Stale.
+**28-oct-2026**: fasttime sacó los labels `needs info` y `Stale` y movió el issue a Feedback Needed. Resumió la propuesta (avisar cuando una violación suprimida se arregla en un lugar y aparece en otro con el conteo igual), la vio útil para el escenario y marcó dos costos: complejidad de mantenimiento y la dificultad en reglas que reportan seguido el mismo texto (no-console). Repitió que hace falta un RFC y pidió opinión a @eslint/eslint-team.
+
+Un tercero (charlesnpx) referenció el issue desde bigbizze/lintai#13 ("bulk suppressions compatible with ESLint, with per-entity counts").
+
+**27-nov-2026**: respondí las dos objeciones. El digest es sobre el multiconjunto de textos normalizados del bucket: si el arreglado y el nuevo tienen texto idéntico, no se mueve y no reporta nada, igual que hoy; solo reporta cuando el contenido suprimido cambió. Al ser textos y no posiciones, los corrimientos y las ediciones en otra parte del archivo no lo mueven. El estado extra es un hash por bucket; matching, conteo y gate no cambian. Ofrecí escribir el RFC.
+
+Pendiente: opinión del equipo sobre el RFC.
 
 ---
 
@@ -379,11 +397,15 @@ Qué pasó: nada aún.
 ## 20 · GoogleChrome/lighthouse-ci #1145
 
 **Link**: https://github.com/GoogleChrome/lighthouse-ci/issues/1145
-**Estado**: Open. Recién posteado, sin respuesta todavía.
+**Estado**: **Closed (completed)** el 29-oct por connorjclark: funciona según lo documentado.
 
 Qué planteé: `maxLength` cuenta items del audit sin comparar selector.
 
-Qué pasó: nada aún.
+Qué pasó:
+
+**29-oct-2026**: connorjclark respondió que es el comportamiento esperado y documentado: `maxLength` es una aserción numérica sin estado sobre `details.items.length`, y `lhci assert` evalúa solo las corridas actuales, sin baseline ni snapshot de items o selectores previos. El texto dice "Closing as not planned", pero GitHub registra el cierre como completed. Sin respuesta mía.
+
+Sin pendientes.
 
 ---
 
@@ -651,7 +673,11 @@ Lo que aporté, tres cosas. Primero, por qué la entidad es el punto de fuga: es
 
 Tercero, y es lo que nadie había dicho: **la compuerta no limpia lo que ya está cruzado.** Un registro cuyos `linked_memory_ids` ya abarcan dos scopes queda igual después de que la #6882 mergee, y por el propio texto del issue `_compute_entity_boosts` sigue contando esos ids en el peso. El fix mira hacia adelante y los registros contaminados quedan silenciosos — la misma forma del bug original, un paso después. Eso separa las opciones A y B, que no son alternativas: B impide que el cruce se cree, A impide que un cruce ya creado se lea.
 
-Qué pasó: nada aún.
+Qué pasó:
+
+**17-nov-2026**: fsy2020 aportó un repro nuevo: el cruce también ocurre dentro de un mismo usuario, entre un scope de usuario y uno de run. B (solo user_id) se mergea en la fila de entidad de A (user_id y run_id); al cerrar la sesión, `AsyncMemory.delete_all` borra en bloque las filas de entidad del scope y B queda sin su link a la entidad, mientras que `Memory` sincrónico lo conserva. Señaló que la compuerta de scope exacto de #6882 lo evitaría, propuso sumar un caso usuario contra run a sus tests y aclaró que #7715 no lo cubre. El defecto pasa de un problema de scoring a pérdida de links en un setup común.
+
+Pendiente: merge de la PR #6882 (abierta, sin actividad desde el 12-oct).
 
 ---
 
@@ -712,11 +738,17 @@ Qué pasó — verificado en vivo el 16-sep-2026: **shanevcantwell** (autor) me 
 ## 43 · BerriAI/litellm #36917
 
 **Link**: https://github.com/BerriAI/litellm/issues/36917
-**Estado**: Open. Un comentario previo, de un tercero que se ofreció a tomarlo el 15-ago y no volvió. Sin PR vinculada. Etiquetado bug, proxy, llm translation y claude code.
+**Estado**: **Closed (completed)** el 5-nov por mateo-berri. **Fix en v1.98.0 (#34290): las entradas system dentro de messages[] llegan al modelo.**
 
 Qué planteé: un mensaje con rol de sistema puesto dentro del arreglo de mensajes se descarta en la traducción y la llamada devuelve 200 igual. Lo caro es el 200: quien llama no puede separar una instrucción de sistema aplicada de una descartada, así que el defecto solo aparece cuando alguien compara salidas a mano. La forma no es de ese campo: cuando la capa de traducción matchea contra las claves que reconoce, lo que no reconoce cae a nada y la respuesta sigue pareciendo normal, así que ensanchar un extractor cierra la instancia y deja la clase abierta. Propuse un chequeo que no depende del campo: antes de despachar, comparar los elementos presentes en la request entrante contra los que el traductor emitió, y reportar la diferencia. Lo no mapeado es un error o un descarte declarado, y eso no obliga a decidir el mapeo de cada campo.
 
 Qué pasó: publicado el 8-sep-2026. Esperando.
+
+**28-oct-2026**: AAbiAbi aportó un repro real en el provider github_copilot: la integración de Claude Code en VS Code manda las líneas seleccionadas como entrada system dentro de messages[], la request da 200 y el modelo responde que no ve el código.
+
+**5-nov-2026**: mateo-berri cerró el issue: el fix está en v1.98.0 (#34290), las entradas system en messages[] llegan al modelo y Claude Code invoca skills. El caso de Copilot quedó en #48568.
+
+Sin pendientes.
 
 ---
 ## 44 · astral-sh/ruff #1149
@@ -733,11 +765,11 @@ Qué pasó: posteado, esperando respuesta. Primer caso nuevo de primera línea d
 
 El paper Engine Provenance (10.5281/zenodo.22722524) llevó el caso de sustitución silenciosa de modelo a más runtimes. Son intervenciones sobre hilos de terceros más un issue propio, no casos nuevos del índice de 43; se registran acá para no perder la traza. Verificado en vivo el 16-sep.
 
-— **anthropics/claude-code #81562** — Open. Sustitución silenciosa (pidieron Fable 5, contestó Sonnet 5). Aporté: certificar lo que respondió y no lo seleccionado, familia vs identificador, motor innombrable = violación. bcherny (mantenedor) etiquetó `area:agents`. Sin respuesta directa.
+— **anthropics/claude-code #81562** — **Closed (not planned) el 18-nov por inactividad.** Sustitución silenciosa (pidieron Fable 5, contestó Sonnet 5). Aporté: certificar lo que respondió y no lo seleccionado, familia vs identificador, motor innombrable = violación. bcherny (mantenedor) etiquetó `area:agents`. Sin respuesta directa.
 
 — **maximhq/bifrost #6742** — Open. Sustitución silenciosa de DeepSeek en el endpoint Anthropic. Aporté los dos ejes que no hay que colapsar: identidad (served vs requested, familia vs identificador) y completitud de declaración (usage colapsado, campo ausente distinguible de cero). Sin respuesta aún.
 
-— **can1357/oh-my-pi #10294** — Open. Atribución de modelo por turno en la TUI. roboomp (colaborador) aceptó mis dos puntos (familia vs identificador; render "unknown" en replay, no el modelo actual) y los sumó a las decisiones abiertas; declinó depender del DOI, con la razón de trabajar contra los hechos de identidad del propio repo.
+— **can1357/oh-my-pi #10294** — **Closed (not planned) el 25-nov por stale.** Atribución de modelo por turno en la TUI. roboomp (colaborador) aceptó mis dos puntos (familia vs identificador; render "unknown" en replay, no el modelo actual) y los sumó a las decisiones abiertas; declinó depender del DOI, con la razón de trabajar contra los hechos de identidad del propio repo.
 
 — **aaif-goose/goose #11041** — En Verification. La disclosure ignora requested cuando falta resolved. jbg (mantenedor) aceptó y TheSeydiCharyyev abrió la **PR #12914** que lo implementa de punta a punta (server, adapter, Desktop). Mi punto quedó como requisito del mantenedor y en el código: el fallback al modelo pedido se muestra como `gpt-4o (requested)`, y un test verifica que un modelo resuelto se rinde sin esa etiqueta y uno no reportado con ella. La invariante —lo no confirmado distinguible de lo confirmado— quedó candada con test. La PR cierra el issue al mergear. Verificado el 17-oct-2026.
 
@@ -771,15 +803,15 @@ Caso 4 — openrewrite/rewrite #8498 — Open — sin historia
 
 Caso 5 — Hypothesis #4854 — **Closed** — cerrado por política AI, respondí, sin reapertura
 
-Caso 6 — spec-kit #4106 — Open — **preset mergeado al catálogo de la comunidad (PR #4201) el 16-sep, #4192 cerrado; dejé las dos advertencias (coverage, unidad) en la PR de core #4160, que sigue abierta con cambios pedidos**
+Caso 6 — spec-kit #4106 — Open — **preset mergeado al catálogo de la comunidad (PR #4201) el 16-sep, #4192 cerrado; dejé las dos advertencias (coverage, unidad) en la PR de core #4160, que sigue abierta con cambios pedidos; #4106 y #4160 marcados stale el 17-nov**
 
-Caso 7 — eslint #21223 — Open — **gap confirmado el 26-oct y en agenda del TSC (semver-minor); PR #21288 de lyh7c00 cerrada sin merge el 1-sep porque el issue no estaba aceptado**
+Caso 7 — eslint #21223 — **Closed (not planned)** — **gap confirmado por el equipo el 26-oct; el TSC rechazó la propuesta el 29-oct**; PR #21288 de lyh7c00 cerrada sin merge el 1-sep
 
 Caso 8 — phpstan #15078 — **Closed (completed)** — respuesta hostil, respondí, mantenedor volvió con respuesta técnica sustantiva y cerró
 
-Caso 9 — rubocop #15570 — Open — sin historia
+Caso 9 — rubocop #15570 — **Closed (completed)** — **PR #15705 de un tercero mergeada el 11-nov (3c84b02): los globs se expanden antes del audit; el fix entró al código**
 
-Caso 10 — eslint #21226 — Open — **fasttime pidió RFC y propuesta concreta en la descripción (21-sep); descripción reescrita el 28-oct; label Stale activo**
+Caso 10 — eslint #21226 — Open — **descripción reescrita el 28-oct; fasttime sacó needs info y Stale y pidió opinión del equipo; respondí sus objeciones (no-console, mantenimiento) el 27-nov**
 
 Caso 11 — SwiftLint #6871 — Open — **confirmado + PR de fix (#6872) por un colaborador; le respondí en la PR con el residuo del grupo completo; reconfirmado 16-sep; 6-oct Akhrameev marcó un falso positivo en la heurística de anclas; PR cerrada por su autor el 2-nov: el límite requiere identidad en la entrada (hash de líneas vecinas), decisión de formato de los mantenedores**
 
@@ -799,7 +831,7 @@ Caso 18 — diff_cover #619 — **Closed (completed)** — cerrado sin comentari
 
 Caso 19 — pa11y-ci #352 — Open — sin historia
 
-Caso 20 — lighthouse-ci #1145 — Open — sin historia
+Caso 20 — lighthouse-ci #1145 — **Closed** — connorjclark (29-oct): funciona según lo documentado, assert sin estado; "not planned" en el texto, completed en GitHub
 
 Caso 21 — eslint-seatbelt #30 — Open — sin historia
 
@@ -837,7 +869,7 @@ Caso 36 — python-genai #2271 — Open, p2 — la otra mitad del 35 una capa ab
 
 Caso 37 — ollama #14259 — Open — Linutesto midió que avisarle al modelo no alcanza: confabuló 3 de 3; **YauhenBichel sumó mediciones (16-sep)**
 
-Caso 38 — mem0 #5439 — Open, **P1** — triage confirmó en código; la compuerta de la PR #6882 no limpia lo ya cruzado
+Caso 38 — mem0 #5439 — Open, **P1** — triage confirmó en código; la compuerta de la PR #6882 no limpia lo ya cruzado; 17-nov un tercero (fsy2020) reprodujo el cruce dentro de un mismo usuario, con pérdida de links en AsyncMemory.delete_all
 
 Caso 39 — codex #9505 — Open — **el proyecto declaró preferir inteligencia del modelo; entré igual, declarado**
 
@@ -846,6 +878,6 @@ Caso 40 — copilot-cli #3945 — Open — la memoria filtrada traía una ruta l
 Caso 41 — claude-code #16600 — Open — el warning es correcto y por eso se ignora; la carga duplicada no la arregla un límite
 Caso 42 — continue #11671 — Open — nueve comentarios y ningún mantenedor; el ensamblado no se puede leer antes de mandarlo; **invitado a operacionalizar, respondí con la firma de la función (16-sep)**
 
-Caso 43 — litellm #36917 — Open — lo caro es el 200; ensanchar un extractor cierra la instancia y deja la clase abierta
+Caso 43 — litellm #36917 — **Closed (completed)** — fix en v1.98.0 (#34290), cerrado el 5-nov; el caso Copilot sigue en #48568
 
 Caso 44 — ruff #1149 — Open — **primera línea; comenté el 14-oct encuadrando count vs git-diff vs identidad; cité Closure Trivialization; esperando respuesta**
