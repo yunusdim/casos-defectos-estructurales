@@ -49,11 +49,11 @@ como recuento vigente al censo del 9 de septiembre, que queda abajo como
 historia.
 
 44 casos indexados, 34 en la primera linea y 10 en la segunda. 42 son
-issues: 18 cerrados y 24 abiertos. Los otros dos son un comentario en una
+issues: 19 cerrados y 23 abiertos. Los otros dos son un comentario en una
 discussion (oxc #22198) y un reporte de disclosure coordinada (MSRC), que no
-tienen estado de issue. 33 casos con respuesta registrada del proyecto
-(comentario, accion o cierre); 11 sin respuesta. Cifras actualizadas al 27 de
-noviembre (movimientos abajo).
+tienen estado de issue. 34 casos con respuesta registrada del proyecto
+(comentario, accion o cierre); 10 sin respuesta. Cifras actualizadas al 4 de
+diciembre (movimientos abajo).
 
 El proyecto escribio y publico el cambio:
 
@@ -96,7 +96,8 @@ Aceptado o en decision, todavia sin construir:
   17-nov.
 
 Los cierres sin cambio tambien estan en el indice, con el motivo. Los mas
-recientes: eslint/eslint #21223, rechazado por el TSC el 29-oct;
+recientes: IBM/audit-ci #356, cerrado el 4-dic como comportamiento
+documentado; eslint/eslint #21223, rechazado por el TSC el 29-oct;
 GoogleChrome/lighthouse-ci #1145, cerrado el 29-oct como comportamiento
 documentado; apache/maven-pmd-plugin #724, not planned el 11-oct.
 Bachmann1234/diff_cover #619 figura cerrado como completed, pero sin
@@ -277,3 +278,11 @@ Verificado en vivo contra cada hilo. Con esto se reconto el censo completo
 - github/spec-kit #4106 y PR #4160. Marcados stale el 17-nov.
 - anthropics/claude-code #81562 y can1357/oh-my-pi #10294. Cerrados por
   inactividad el 18-nov y el 25-nov.
+
+## Movimientos al 4 de diciembre de 2026
+
+- IBM/audit-ci #356. quinnturner lo cerro el 4-dic sin cambio de codigo: un
+  GHSA-ID sin ruta cubre el advisory en todos los paths a proposito, y para una
+  ocurrencia revisada el README recomienda la entrada con ruta, que audit-ci
+  imprime al fallar. Respondi aceptando el cierre y senalando que el riesgo
+  esta en el default. Pasa de sin respuesta a cerrado con respuesta.
