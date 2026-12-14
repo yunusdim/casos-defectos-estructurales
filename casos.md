@@ -1,6 +1,6 @@
 # Casos — defectos estructurales reportados
 
-Corte: 2026-09-09. Abre la segunda línea de casos, sobre gobierno determinista de contexto, a partir de RICK Runtime v9. La auditoría en vivo de los 33 casos de la primera línea es del 18-ago. La actualización previa fue del 17-ago (incorpora el movimiento del 16-ago en 6 casos — 4 cierres nuevos y 2 respuestas sustantivas de mantenedor — sobre la base del segundo rastrillaje de 6 categorías nuevas y el filing de 11 issues más: 9 en vivo + 2 code-only). Ledger de todos los casos donde participé: qué se planteó, qué aporté, qué pasó, si hay historia o no. Verificado contra el estado real de cada issue/discussion/reporte, no contra memoria de sesión. Movimientos verificados al 16-sep-2026 registrados en cada caso afectado y en la sección de circulación de Engine Provenance al final. El 14-oct-2026 se agregó el caso 44 (primera línea, ruff #1149): el índice pasa a 44, el censo agregado sigue siendo el del 9-sep (33 en primera línea, 10 en segunda, 43 indexados a esa fecha). El 17-oct-2026 se actualizó la circulación de goose #11041: el punto que dejé quedó en el código (PR #12914) y candado con test. El 28-oct-2026 se actualizaron contra el estado en vivo los casos 2, 7, 10, 11, 14, 18, 23, 32 y 34 (cierres de dependency-cruiser #1078, maven-pmd-plugin #724 y transformers #29279; eslint #21223 en agenda del TSC; diff_cover #619 pasa a incierto); con eso se recontó el censo en vivo: 44 indexados (34 en primera línea, 10 en segunda), 42 issues con 14 cerrados y 28 abiertos, más 1 comentario en discussion y 1 reporte MSRC, y 30 casos con respuesta registrada del proyecto (comentario, acción o cierre). El 3-nov-2026 se actualizaron los casos 11 (SwiftLint #6871: PR #6872 cerrada por su autor) y 28 (simian #23: reproducido, fix del CLI en PR #28); el censo pasa a 31 casos con respuesta y 13 sin respuesta. El 27-nov-2026 se actualizaron contra el estado en vivo los casos 6, 7, 9, 10, 20, 38 y 43 y la circulación (claude-code #81562 y oh-my-pi #10294, cerrados por inactividad); el censo pasa a 18 cerrados y 24 abiertos entre los 42 issues, y a 33 casos con respuesta y 11 sin respuesta. El 4-dic-2026 se actualizó el caso 29 (audit-ci #356, cerrado con respuesta); el censo pasa a 19 cerrados y 23 abiertos, y a 34 casos con respuesta y 10 sin respuesta. El Resumen de abajo queda como censo del 9-sep.
+Corte: 2026-09-09. Abre la segunda línea de casos, sobre gobierno determinista de contexto, a partir de RICK Runtime v9. La auditoría en vivo de los 33 casos de la primera línea es del 18-ago. La actualización previa fue del 17-ago (incorpora el movimiento del 16-ago en 6 casos — 4 cierres nuevos y 2 respuestas sustantivas de mantenedor — sobre la base del segundo rastrillaje de 6 categorías nuevas y el filing de 11 issues más: 9 en vivo + 2 code-only). Ledger de todos los casos donde participé: qué se planteó, qué aporté, qué pasó, si hay historia o no. Verificado contra el estado real de cada issue/discussion/reporte, no contra memoria de sesión. Movimientos verificados al 16-sep-2026 registrados en cada caso afectado y en la sección de circulación de Engine Provenance al final. El 14-oct-2026 se agregó el caso 44 (primera línea, ruff #1149): el índice pasa a 44, el censo agregado sigue siendo el del 9-sep (33 en primera línea, 10 en segunda, 43 indexados a esa fecha). El 17-oct-2026 se actualizó la circulación de goose #11041: el punto que dejé quedó en el código (PR #12914) y candado con test. El 28-oct-2026 se actualizaron contra el estado en vivo los casos 2, 7, 10, 11, 14, 18, 23, 32 y 34 (cierres de dependency-cruiser #1078, maven-pmd-plugin #724 y transformers #29279; eslint #21223 en agenda del TSC; diff_cover #619 pasa a incierto); con eso se recontó el censo en vivo: 44 indexados (34 en primera línea, 10 en segunda), 42 issues con 14 cerrados y 28 abiertos, más 1 comentario en discussion y 1 reporte MSRC, y 30 casos con respuesta registrada del proyecto (comentario, acción o cierre). El 3-nov-2026 se actualizaron los casos 11 (SwiftLint #6871: PR #6872 cerrada por su autor) y 28 (simian #23: reproducido, fix del CLI en PR #28); el censo pasa a 31 casos con respuesta y 13 sin respuesta. El 27-nov-2026 se actualizaron contra el estado en vivo los casos 6, 7, 9, 10, 20, 38 y 43 y la circulación (claude-code #81562 y oh-my-pi #10294, cerrados por inactividad); el censo pasa a 18 cerrados y 24 abiertos entre los 42 issues, y a 33 casos con respuesta y 11 sin respuesta. El 4-dic-2026 se actualizó el caso 29 (audit-ci #356, cerrado con respuesta); el censo pasa a 19 cerrados y 23 abiertos, y a 34 casos con respuesta y 10 sin respuesta. El 14-dic-2026 se actualizaron los casos 1 (ArchUnit #1700, primera respuesta del mantenedor) y 28 (simian #23, cerrado); el censo pasa a 20 cerrados y 22 abiertos, y a 35 casos con respuesta y 9 sin respuesta. El Resumen de abajo queda como censo del 9-sep.
 
 Resumen: 31 issues de GitHub + 1 comentario en discussion + 1 reporte MSRC = 33 casos en la primera línea (+ 1 intento bloqueado, mypy-baseline, no cuenta como caso), más 10 en la segunda: 43 en total. 11 cerrados: 4 con resultado a favor (import-linter #375 completed con la PR #376 mergeada y crédito en docs/authors.md; jscpd #938 implementado y publicado en la release v5.1.0; knip #1949 aceptado y derivado a #1532, que al 9-sep sigue abierto; gemini-cli #28859 completed con la PR #29252 del mantenedor mergeada el 8-sep), 3 con comentario del mantenedor (phpstan #15078 completed tras respuesta sustantiva, golangci-lint #6714 declined, deptry #1654 not-planned con "AI slop") y 4 sin ningún comentario (dependency-check #8751, pip-audit #1113 y diff_cover #619, todos not-planned/completed mudos, más Hypothesis #4854 cerrado por política de AI). Entre los abiertos con intercambio real: SwiftLint #6871 tiene PR de fix abierta por un tercero; dependency-cruiser #1078 con las dos propuestas aceptadas como trabajo futuro; eslint #21223 etiquetado `core` y `feature`, con la implementación en discusión en el equipo; eslint #21226 respondido con repro verificado tras el pedido de caso de uso; stylelint #9438 retitulado por el mantenedor (jeddy3) y aceptado como pedido de función; gitleaks #2239 y bandit #1467 reproducidos de forma independiente por terceros. MSRC: cerrado el 24-ago-2026 como Low severity, sin CVE, fix planificado — detalle completo en el caso 15. El resto, sin respuesta todavía.
 
@@ -9,11 +9,17 @@ Resumen: 31 issues de GitHub + 1 comentario en discussion + 1 reporte MSRC = 33 
 ## 1 · TNG/ArchUnit #1700
 
 **Link**: https://github.com/TNG/ArchUnit/issues/1700
-**Estado**: Open. Sin historia — 0 comentarios.
+**Estado**: Open, label `question`. **schulzjo-tng (mantenedor) se asignó el issue el 14-dic y preguntó; respondí el mismo día.**
 
 Qué planteé: `FreezingArchRule` está bien diseñado (absorbe violación puntual, no permite la clase — no degenera como el criterio de separación genérico predice). El gap: no expone el tamaño del store congelado ni su delta. Un build verde con el store creciendo 40 líneas y uno con el store bajando 40 son indistinguibles desde afuera. Pedí exponer store size / delta.
 
-Qué pasó: nada aún.
+Qué pasó:
+
+**14-dic-2026**: schulzjo-tng se asignó el issue, le puso el label `question` y preguntó dos cosas: si `freeze.store.default.allowStoreCreation=false` y `allowStoreUpdate=false` no resuelven la observación, y qué formato de reporte propongo para el número de violaciones (por ejemplo un JUnit report para la CI), porque no le quedaba claro el problema.
+
+**14-dic-2026**: respondí planteando primero el problema: un build verde con una regla congelada solo dice que no apareció una violación desconocida, no si la deuda congelada baja o sube. Las dos propiedades vuelven el store de solo lectura en CI y cierran ahí el crecimiento silencioso, pero no cubren el flujo donde el store se actualiza localmente y se commitea. Como formato propuse una línea por regla congelada en la salida del test, con la cantidad de violaciones almacenadas y cuántas se sacaron y agregaron desde la última escritura del store, visible en el log o el system-out de JUnit.
+
+Pendiente: respuesta del mantenedor.
 
 ---
 
@@ -521,7 +527,7 @@ Pendiente: respuesta del owner a esos dos puntos, e implementación.
 ## 28 · quandarypeak/simian #23
 
 **Link**: https://github.com/quandarypeak/simian/issues/23
-**Estado**: Open. **Reproducido por el colaborador; fix del flag de CLI en la PR #28; persistencia de fingerprints entre corridas rechazada por diseño.**
+**Estado**: **Closed (completed)** el 14-dic por Raystudioqp. **Fix del flag de CLI (commit c4c126d); persistencia de fingerprints entre corridas rechazada por diseño.**
 
 Qué planteé: `Checker.check()` gatea por count/% agregado sin ubicación.
 
@@ -531,7 +537,9 @@ Qué pasó: nada aún.
 
 **3-nov-2026**: respondí aceptando el diseño y dejé registrado que la identidad ya existe del lado de Simian (fingerprint por set) pero el gate de failOnDuplication sigue decidiendo por agregado.
 
-Pendiente: merge de la PR #28.
+**14-dic-2026**: Raystudioqp cerró el issue como completed con el commit c4c126d, que lleva el fix de `-failOnDuplication=N%` al CLI. La persistencia de fingerprints entre corridas queda fuera por diseño.
+
+Sin pendientes.
 
 ---
 
@@ -801,7 +809,7 @@ Metodología del rastrillaje: búsquedas en paralelo por categoría, código fue
 
 ## Índice — estado e historia, caso por caso
 
-Caso 1 — ArchUnit #1700 — Open — sin historia
+Caso 1 — ArchUnit #1700 — Open — **el mantenedor (schulzjo-tng) se asignó el issue y preguntó el 14-dic; respondí el mismo día con el problema y una línea de reporte por regla congelada**
 
 Caso 2 — dependency-cruiser #1078 — **Closed (completed)** — **v18.3.0 (delta + shrink-only) y v18.4.0 (stale en reporters, exit no-cero); cerrado por el owner el 22-sep; clave confirmada sin severidad**
 
@@ -857,7 +865,7 @@ Caso 26 — deptry #1654 — **Closed (not planned)** — "AI slop", respondí c
 
 Caso 27 — jscpd #938 — **Closed (implementado)** — el mantenedor publicó **v5.1.0** con el baseline de clones; los dos puntos que levanté quedaron dentro
 
-Caso 28 — simian #23 — Open — **reproducido por el colaborador (2-nov); fix del flag de CLI en la PR #28; persistencia entre corridas rechazada por diseño; respondí el 3-nov**
+Caso 28 — simian #23 — **Closed (completed)** — **reproducido por el colaborador (2-nov); fix del flag de CLI cerrado con el commit c4c126d el 14-dic; persistencia entre corridas rechazada por diseño; respondí el 3-nov**
 
 Caso 29 — audit-ci #356 — **Closed (completed)** — quinnturner (4-dic): funciona según lo documentado, la entrada con ruta es la vía para una ocurrencia revisada; respondí aceptando el cierre el 4-dic
 
