@@ -49,10 +49,10 @@ como recuento vigente al censo del 9 de septiembre, que queda abajo como
 historia.
 
 44 casos indexados, 34 en la primera linea y 10 en la segunda. 42 son
-issues: 19 cerrados y 23 abiertos. Los otros dos son un comentario en una
+issues: 20 cerrados y 22 abiertos. Los otros dos son un comentario en una
 discussion (oxc #22198) y un reporte de disclosure coordinada (MSRC), que no
-tienen estado de issue. 34 casos con respuesta registrada del proyecto
-(comentario, accion o cierre); 10 sin respuesta. Cifras actualizadas al 4 de
+tienen estado de issue. 35 casos con respuesta registrada del proyecto
+(comentario, accion o cierre); 9 sin respuesta. Cifras actualizadas al 14 de
 diciembre (movimientos abajo).
 
 El proyecto escribio y publico el cambio:
@@ -96,7 +96,8 @@ Aceptado o en decision, todavia sin construir:
   17-nov.
 
 Los cierres sin cambio tambien estan en el indice, con el motivo. Los mas
-recientes: IBM/audit-ci #356, cerrado el 4-dic como comportamiento
+recientes: quandarypeak/simian #23, cerrado el 14-dic con el fix del flag
+de CLI y la persistencia entre corridas rechazada por diseno; IBM/audit-ci #356, cerrado el 4-dic como comportamiento
 documentado; eslint/eslint #21223, rechazado por el TSC el 29-oct;
 GoogleChrome/lighthouse-ci #1145, cerrado el 29-oct como comportamiento
 documentado; apache/maven-pmd-plugin #724, not planned el 11-oct.
@@ -286,3 +287,14 @@ Verificado en vivo contra cada hilo. Con esto se reconto el censo completo
   ocurrencia revisada el README recomienda la entrada con ruta, que audit-ci
   imprime al fallar. Respondi aceptando el cierre y senalando que el riesgo
   esta en el default. Pasa de sin respuesta a cerrado con respuesta.
+
+## Movimientos al 14 de diciembre de 2026
+
+- TNG/ArchUnit #1700. Primera respuesta del mantenedor: schulzjo-tng se asigno
+  el issue y pregunto si allowStoreCreation=false y allowStoreUpdate=false no
+  lo resuelven, y que formato de reporte propongo. Respondi el mismo dia: esas
+  propiedades cierran el crecimiento silencioso en CI pero no el flujo donde el
+  store se actualiza localmente y se commitea; propuse una linea por regla
+  congelada con la cantidad almacenada y el delta desde la ultima escritura.
+- quandarypeak/simian #23. Cerrado como completed el 14-dic con el commit
+  c4c126d, que lleva el fix de -failOnDuplication=N% al CLI.
