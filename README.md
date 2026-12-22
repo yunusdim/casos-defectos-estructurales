@@ -76,7 +76,8 @@ El proyecto mergeo mi parche:
 Un tercero escribio o esta escribiendo el fix:
 
 - PyCQA/bandit #1467. Un tercero reprodujo el caso y escribio el fix. El
-  repo no acepta PRs externas.
+  repo no acepta PRs externas. El 20-dic otro tercero probo ese fix y el
+  22-dic aparecio un segundo fix en otro fork; respondi el 22-dic.
 - realm/SwiftLint #6871. LizunovSergey cerro su PR #6872 el 2-nov: el fix
   necesita identidad en la entrada de baseline, decision de formato de los
   mantenedores.
