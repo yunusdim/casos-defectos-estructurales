@@ -49,10 +49,10 @@ como recuento vigente al censo del 9 de septiembre, que queda abajo como
 historia.
 
 44 casos indexados, 34 en la primera linea y 10 en la segunda. 42 son
-issues: 20 cerrados y 22 abiertos. Los otros dos son un comentario en una
+issues: 21 cerrados y 21 abiertos. Los otros dos son un comentario en una
 discussion (oxc #22198) y un reporte de disclosure coordinada (MSRC), que no
 tienen estado de issue. 35 casos con respuesta registrada del proyecto
-(comentario, accion o cierre); 9 sin respuesta. Cifras actualizadas al 14 de
+(comentario, accion o cierre); 9 sin respuesta. Cifras actualizadas al 22 de
 diciembre (movimientos abajo).
 
 El proyecto escribio y publico el cambio:
@@ -92,12 +92,12 @@ Aceptado o en decision, todavia sin construir:
   propuesta concreta el 28-oct, objeciones respondidas el 27-nov.
 - webpro-nl/knip #1949. Aceptado y derivado a #1532, que sigue abierto.
 - stylelint/stylelint #9438. Retitulado y aceptado como pedido de funcion.
-- github/spec-kit #4106. Preset en el catalogo de la comunidad (PR #4201);
-  el PR de un tercero, #4160, sigue abierto. Los dos, marcados stale el
-  17-nov.
 
 Los cierres sin cambio tambien estan en el indice, con el motivo. Los mas
-recientes: quandarypeak/simian #23, cerrado el 14-dic con el fix del flag
+recientes: github/spec-kit #4106, cerrado el 20-dic por el bot de stale como
+not planned, con el preset en el catalogo de la comunidad (PR #4201) y el PR
+de un tercero al core, #4160, cerrado sin merge el mismo dia;
+quandarypeak/simian #23, cerrado el 14-dic con el fix del flag
 de CLI y la persistencia entre corridas rechazada por diseno; IBM/audit-ci #356, cerrado el 4-dic como comportamiento
 documentado; eslint/eslint #21223, rechazado por el TSC el 29-oct;
 GoogleChrome/lighthouse-ci #1145, cerrado el 29-oct como comportamiento
@@ -299,3 +299,16 @@ Verificado en vivo contra cada hilo. Con esto se reconto el censo completo
   congelada con la cantidad almacenada y el delta desde la ultima escritura.
 - quandarypeak/simian #23. Cerrado como completed el 14-dic con el commit
   c4c126d, que lleva el fix de -failOnDuplication=N% al CLI.
+
+## Movimientos al 22 de diciembre de 2026
+
+- PyCQA/bandit #1467. El 20-dic un tercero probo el fix de MGpromax con un
+  caso de dos archivos y total constante: el fix reporta el hallazgo extra.
+  El 22-dic otro tercero publico un segundo fix en su fork, con el mismo
+  enfoque. Respondi el 22-dic: la multiplicidad cubre el caso reportado y no
+  poder decir cual ocurrencia identica es la nueva es el limite esperado.
+  Sin mantenedores en el hilo todavia.
+- github/spec-kit #4106 y PR #4160. Cerrados por el bot de stale el 20-dic,
+  el issue como not planned y el PR sin merge. El mantenedor habia dejado el
+  preset como opt-in y diferido el core hasta tener corridas de agente antes
+  y despues.
